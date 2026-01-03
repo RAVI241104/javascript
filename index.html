@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Bus & Train Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Online Bus & Train Booking</h1>
+        <form id="bookingForm">
+            <div class="field-group">
+                <label>Travel Type:</label>
+                <select id="travelType" required>
+                    <option value="">Select</option>
+                    <option value="Bus">Bus</option>
+                    <option value="Train">Train</option>
+                </select>
+            </div>
+
+            <div class="field-group">
+                <label>From:</label>
+                <input type="text" id="from" placeholder="Origin" required>
+            </div>
+
+            <div class="field-group">
+                <label>To:</label>
+                <input type="text" id="to" placeholder="Destination" required>
+            </div>
+
+            <div class="field-group">
+                <label>Date:</label>
+                <input type="date" id="date" required>
+            </div>
+
+            <button type="submit">Book Ticket</button>
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
